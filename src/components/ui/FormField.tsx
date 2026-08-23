@@ -3,7 +3,7 @@ export default function FormField({
   label,
   children,
 }: {
-  label: string;
+  label?: string;
   children: ReactNode;
 }) {
   return (

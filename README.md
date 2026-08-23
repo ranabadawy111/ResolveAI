@@ -1,31 +1,123 @@
-# ResolveAI V2
+# ResolveAI — AI Support Operations Dashboard
 
-A polished frontend-only AI support operations dashboard built with React, TypeScript, Redux Toolkit, RTK Query, Tailwind CSS v4, Framer Motion, Recharts and React Router.
+A polished, frontend-first AI support operations dashboard built with React and TypeScript.
 
-## Run
+ResolveAI is designed as a modern customer support workspace where support teams can manage customers, create and track tickets, monitor notifications, configure workspace preferences, and interact with an AI Copilot for contextual support assistance.
 
-```bash
-npm install
-npm run dev
-```
+The project is intentionally built to work without a backend or API keys, making it fully deployable as a standalone frontend demo while keeping the architecture ready for a real production backend.
 
-## What works without a backend
+## 🚀 Live Demo
 
-- Demo authentication + logout with localStorage persistence
-- Add customer
-- Create ticket
+[Live Demo →](YOUR_VERCEL_URL)
+
+## ✨ Overview
+
+ResolveAI focuses on the workflow of a modern customer support team rather than being a simple CRUD dashboard.
+
+The application includes:
+
+- Customer management
+- Support ticket creation and management
 - Ticket search and filtering
-- Notifications dropdown
-- Settings with persisted preferences
+- AI-powered support assistance
+- Context-aware Copilot responses
+- Notifications
+- Demo authentication
+- Workspace settings
 - Help center / FAQ
-- AI Copilot with contextual frontend responses
-- Redux Toolkit + RTK Query data layer
-- Customer and ticket data persisted in localStorage
+- Persistent browser data
+- Responsive dashboard UI
+- Dark workspace design
+- Redux Toolkit state management
+- RTK Query data layer
 
-## Real AI / production backend
+All demo functionality works entirely on the frontend using localStorage, so the project requires:
 
-The Copilot currently uses a local response engine intentionally so the portfolio project works with zero API keys and zero backend. For a production integration, keep API keys off the frontend and connect the existing RTK Query layer to a backend endpoint that calls the chosen LLM provider.
+- No backend
+- No database
+- No API keys
+- No external AI service
 
-## Reset demo data
+---
 
-Open DevTools → Application → Local Storage and remove keys starting with `resolveai_`, then refresh.
+## 🎯 Key Features
+
+### 🔐 Demo Authentication
+
+A frontend authentication flow with:
+
+- Login
+- Logout
+- Protected dashboard routes
+- Persistent authentication state
+- localStorage-based session persistence
+
+The authentication layer is intentionally designed for demonstration purposes.
+
+For production, it can be replaced with a real authentication API without changing the overall UI architecture.
+
+---
+
+### 👥 Customer Management
+
+Support teams can add customers directly from the dashboard.
+
+Each customer can have:
+
+- Name
+- Email
+- Subscription plan
+- Customer health status
+
+Customer data is persisted in localStorage so changes remain available after refreshing the application.
+
+---
+
+### 🎫 Ticket Management
+
+Create support tickets with:
+
+- Subject
+- Customer
+- Priority
+- Channel
+- Category
+- Message
+
+Tickets can also be searched and filtered to help support agents quickly locate relevant conversations.
+
+---
+
+### 🤖 AI Copilot
+
+ResolveAI includes a frontend AI Copilot designed to simulate contextual support assistance.
+
+The Copilot can respond based on the current support context instead of using a completely static chatbot response.
+
+The current implementation intentionally uses a local response engine so the project can run without:
+
+- OpenAI API keys
+- Backend services
+- External AI providers
+
+This makes the AI experience fully deployable in a portfolio environment.
+
+#### Production AI Architecture
+
+For a real application, the frontend should never expose an LLM API key.
+
+The existing data layer can be connected to a backend endpoint such as:
+
+```text
+React Application
+       ↓
+RTK Query
+       ↓
+Backend API
+       ↓
+AI Service / LLM Provider
+       ↓
+Response
+       ↓
+React Application
+```

@@ -77,7 +77,7 @@ export default function Select({
   };
 
   return (
-    <FormField label={label}>
+    <FormField label={label ?? ""}>
       <div ref={containerRef} className={`relative ${className}`}>
         {/* Trigger */}
         <button
