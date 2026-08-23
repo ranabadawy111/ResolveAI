@@ -8,7 +8,7 @@ The project is intentionally built to work without a backend or API keys, making
 
 ## 🚀 Live Demo
 
-[Live Demo →](YOUR_VERCEL_URL)
+[Live Demo →](https://resolve-ai-two-rosy.vercel.app)
 
 ## ✨ Overview
 
