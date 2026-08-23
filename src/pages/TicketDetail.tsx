@@ -112,7 +112,7 @@ export default function TicketDetail() {
             </div>
           </Panel>
           <Link
-            to="/ai-copilot"
+            to={`/ai-copilot?ticket=${ticket.id}&customer=${encodeURIComponent(ticket.customer)}&subject=${encodeURIComponent(ticket.subject)}`}
             className="block rounded-2xl p-5 bg-gradient-to-br from-indigo-500/15 to-violet-500/10 border border-indigo-400/10 hover:border-indigo-300/20"
           >
             <Sparkles size={18} className="text-violet-300" />
